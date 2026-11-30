@@ -1,2 +1,12 @@
-# graduate-student-management-system-gui
-A complete Graduate Student Management System built in Python with Tkinter GUI. Add, search, update &amp; delete student records easily. Data is auto-saved in CSV/Excel file. Clean UI, no Excel needed, works offline. Perfect for colleges &amp; universities.
+# Graduate Student Management System
+
+A simple & powerful desktop app for colleges to manage graduate students.
+
+Features:
+- Add New Student with Button
+- Search Student by Roll No
+- Update & Delete Records
+- Auto Save in Excel/CSV File
+- Beautiful Tkinter GUI - No Excel Needed
+
+Made with Python + Tkinter
